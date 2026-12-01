@@ -289,8 +289,8 @@ df_pesos |>
 #### Com fator ----
 
 media_pesos_fatores <- df_pesos |>
-  dplyr::summarise(media = Weight |> mean() |> round(2),
-                   sd = Weight |> sd() |> round(2),
+  dplyr::summarise(media = Weight |> mean(),
+                   sd = Weight |> sd(),
                    .by = c(Ordem, Factor)) |>
   dplyr::rename("Weight" = media) |>
   dplyr::mutate(Ordem = Ordem |>
